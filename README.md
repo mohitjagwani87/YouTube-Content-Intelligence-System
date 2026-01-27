@@ -2,7 +2,7 @@
 
 A comprehensive learning project focused on building an automated video transcription and summarization system. This platform demonstrates the integration of modern language processing techniques to extract and condense information from YouTube content.
 
-## 📝 About This Project:
+##  About This Project:
 This is a personal research and development project where I'm building a practical solution for content analysis. The platform automatically transcribes and summarizes YouTube videos using open-source language models including Llama 2, Whisper, and the Haystack framework. My objective is to gain deep technical understanding of natural language processing pipelines, from audio transcription to text summarization, while maintaining efficient resource utilization on standard CPU architecture.
 
 ## Technical Objectives:
